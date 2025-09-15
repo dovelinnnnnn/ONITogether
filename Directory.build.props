@@ -1,0 +1,13 @@
+<Project>
+
+    <Import Condition="Exists('$(MSBuildProjectFullPath).user')" Project="$(MSBuildProjectFullPath).user" />
+    <PropertyGroup Condition="!Exists('$(MSBuildProjectFullPath).user')">
+        <SteamLibraryPath>C:\Program Files (x86)\Steam</SteamLibraryPath>
+    </PropertyGroup>
+
+    <PropertyGroup>
+        <ExposedLibrariesPath>$(MSBuildThisFileDirectory)\lib\exposed</ExposedLibrariesPath>
+        <ManagedPath>$(SteamLibraryPath)\steamapps\common\OxygenNotIncluded\OxygenNotIncluded_Data\Managed</ManagedPath>
+        <ModInstallationPath>$(UserProfile)\Documents\Klei\OxygenNotIncluded\mods\dev\$(MSBuildProjectName)</ModInstallationPath>
+    </PropertyGroup>
+</Project>
